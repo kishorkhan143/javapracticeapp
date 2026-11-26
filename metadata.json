@@ -1,0 +1,8 @@
+{
+  "name": "Java Practice Platform",
+  "description": "Production-ready Java coding practice platform with 114 challenges, in-browser execution, test runner, Monaco editor, and reference solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
